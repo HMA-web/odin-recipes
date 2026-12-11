@@ -1,0 +1,35 @@
+h1 {
+ font-family : "Times New Roman", serif;
+ text-align : center ;
+}
+.links a {
+    color: rgb(105, 124, 219);
+    font-size: 20px;
+    font-weight: 700 ;
+    
+}
+.steak {
+    height: auto ;
+    width: 700px;
+}
+.home-link {
+    font-size: 20px;
+    font-weight: 700 ;
+    margin: 30px ;
+}
+.home-bg {
+    
+    background-image: linear-gradient(
+    to right,
+    rgba(20, 14, 10, 100),
+    rgba(92, 45, 22, 0.25)
+    ),
+    url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+   
+}
